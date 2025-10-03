@@ -1,0 +1,23 @@
+{
+    "name": "alfianm/filament-signature-pad",
+    "description": "A Filament v4 plugin that adds a Signature Pad field.",
+    "type": "library",
+    "license": "MIT",
+    "autoload": {
+        "psr-4": {
+            "Alfianm\\FilamentSignaturePad\\": "src/"
+        }
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "Alfianm\\FilamentSignaturePad\\SignaturePadServiceProvider"
+            ]
+        }
+    },
+    "require": {
+        "php": "^8.2",
+        "filament/filament": "^4.0",
+        "illuminate/support": "^11.0|^12.0"
+    }
+}
